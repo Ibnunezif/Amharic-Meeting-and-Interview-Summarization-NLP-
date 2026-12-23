@@ -1,0 +1,71 @@
+transcript_id,type,source,origin,date,license,words,speakers,has_decisions,synthetic,n_gold_actions,case_tested
+T01,meeting,meeting,none (not recorded),12/23/2026,n/a,71,4,yes,yes,5,clear decisions + tasks; feminine form ????
+T02,meeting,meeting,none (not recorded),12/23/2026,n/a,86,5,yes,yes,6,rejected option (negated decision) + tasks
+T03,meeting,meeting,none (not recorded),12/23/2026,n/a,85,5,yes,yes,4,"decision with amount, deadline and owners"
+T04,meeting,meeting,none (not recorded),12/23/2026,n/a,53,4,no,yes,0,NO decision (hard negative); negated agreement
+T05,interview,interview,none (not recorded),12/23/2026,n/a,67,2,no,yes,0,NO decision; opinion sentences contain ????? (false-positive test)
+T06,interview,interview,none (not recorded),12/23/2026,n/a,58,2,no,yes,0,NO decision; 'I have not decided' (negation false-positive test); numbers
+T07,meeting,meeting,none (not recorded),12/23/2026,n/a,46,4,yes,yes,4,NO punctuation at all (split by turn); several tasks
+T08,meeting,meeting,none (not recorded),12/23/2026,n/a,58,4,yes,yes,4,decision reversed later (superseded decision is NOT gold)
+T09,interview,interview,none (not recorded),12/23/2026,n/a,48,2,no,yes,0,"NO decision; fillers (?...), ellipses, informal speech"
+T10,meeting,meeting,none (not recorded),12/23/2026,n/a,57,4,yes,yes,5,multiple owners and deadlines; suggestions that are not decisions
+G001,meeting,meeting,none,12/23/2026,n/a,198,5,yes,yes,14,"meeting; 4 decisions, 10 tasks; undecided item"
+G002,meeting,meeting,none,12/23/2026,n/a,182,5,yes,yes,9,"meeting; 4 decisions, 5 tasks; undecided item"
+G003,meeting,meeting,none,12/23/2026,n/a,186,5,yes,yes,9,"meeting; 4 decisions, 5 tasks; undecided item"
+G004,meeting,meeting,none,12/23/2026,n/a,165,4,yes,yes,8,"meeting; 3 decisions, 5 tasks; undecided item"
+G005,meeting,meeting,none,12/23/2026,n/a,196,4,yes,yes,10,"meeting; 5 decisions, 5 tasks"
+G006,meeting,meeting,none,12/23/2026,n/a,210,4,yes,yes,14,"meeting; 5 decisions, 9 tasks; undecided item"
+G007,meeting,meeting,none,12/23/2026,n/a,214,5,yes,yes,14,"meeting; 6 decisions, 8 tasks"
+G008,meeting,meeting,none,12/23/2026,n/a,215,5,yes,yes,11,"meeting; 5 decisions, 6 tasks"
+G009,meeting,meeting,none,12/23/2026,n/a,195,5,yes,yes,10,"meeting; 5 decisions, 5 tasks"
+G010,meeting,meeting,none,12/23/2026,n/a,159,4,yes,yes,11,"meeting; 3 decisions, 8 tasks; undecided item; NO punctuation"
+G011,meeting,meeting,none,12/23/2026,n/a,196,5,yes,yes,13,"meeting; 6 decisions, 7 tasks"
+G012,meeting,meeting,none,12/23/2026,n/a,239,5,yes,yes,14,"meeting; 6 decisions, 8 tasks"
+G013,meeting,meeting,none,12/23/2026,n/a,247,5,yes,yes,15,"meeting; 6 decisions, 9 tasks"
+G014,meeting,meeting,none,12/23/2026,n/a,156,5,yes,yes,12,"meeting; 3 decisions, 9 tasks; undecided item"
+G015,meeting,meeting,none,12/23/2026,n/a,125,5,yes,yes,8,"meeting; 3 decisions, 5 tasks"
+G016,meeting,meeting,none,12/23/2026,n/a,291,5,yes,yes,18,"meeting; 6 decisions, 12 tasks; undecided item"
+G017,meeting,meeting,none,12/23/2026,n/a,116,5,yes,yes,7,"meeting; 3 decisions, 4 tasks; undecided item"
+G018,meeting,meeting,none,12/23/2026,n/a,163,5,yes,yes,7,"meeting; 4 decisions, 3 tasks; undecided item"
+G019,meeting,meeting,none,12/23/2026,n/a,165,5,yes,yes,10,"meeting; 4 decisions, 6 tasks"
+G020,meeting,meeting,none,12/23/2026,n/a,191,4,yes,yes,9,"meeting; 5 decisions, 4 tasks; NO punctuation"
+G021,meeting,meeting,none,12/23/2026,n/a,230,5,yes,yes,15,"meeting; 5 decisions, 10 tasks; undecided item"
+G022,meeting,meeting,none,12/23/2026,n/a,250,5,yes,yes,18,"meeting; 6 decisions, 12 tasks"
+G023,meeting,meeting,none,12/23/2026,n/a,105,5,yes,yes,8,"meeting; 3 decisions, 5 tasks"
+G024,meeting,meeting,none,12/23/2026,n/a,143,4,yes,yes,5,"meeting; 3 decisions, 2 tasks; undecided item"
+G025,meeting,meeting,none,12/23/2026,n/a,291,5,yes,yes,19,"meeting; 6 decisions, 13 tasks; undecided item"
+G026,meeting,meeting,none,12/23/2026,n/a,223,5,yes,yes,11,"meeting; 5 decisions, 6 tasks; undecided item"
+G027,meeting,meeting,none,12/23/2026,n/a,184,5,yes,yes,12,"meeting; 4 decisions, 8 tasks"
+G028,meeting,meeting,none,12/23/2026,n/a,153,5,yes,yes,10,"meeting; 4 decisions, 6 tasks"
+G029,meeting,meeting,none,12/23/2026,n/a,154,4,yes,yes,11,"meeting; 4 decisions, 7 tasks"
+G030,meeting,meeting,none,12/23/2026,n/a,127,4,yes,yes,3,"meeting; 3 decisions, 0 tasks; undecided item; NO punctuation"
+G031,meeting,meeting,none,12/23/2026,n/a,282,4,yes,yes,19,"meeting; 6 decisions, 13 tasks; undecided item"
+G032,meeting,meeting,none,12/23/2026,n/a,136,4,yes,yes,7,"meeting; 4 decisions, 3 tasks"
+G033,meeting,meeting,none,12/23/2026,n/a,122,5,yes,yes,7,"meeting; 3 decisions, 4 tasks"
+G034,meeting,meeting,none,12/23/2026,n/a,228,5,yes,yes,18,"meeting; 6 decisions, 12 tasks"
+G035,meeting,meeting,none,12/23/2026,n/a,197,5,yes,yes,10,"meeting; 6 decisions, 4 tasks"
+G036,meeting,meeting,none,12/23/2026,n/a,495,5,yes,yes,30,"meeting; 12 decisions, 18 tasks; undecided item"
+G037,meeting,meeting,none,12/23/2026,n/a,502,5,yes,yes,35,"meeting; 12 decisions, 23 tasks; undecided item"
+G038,meeting,meeting,none,12/23/2026,n/a,474,5,yes,yes,30,"meeting; 12 decisions, 18 tasks; undecided item"
+G039,meeting,meeting,none,12/23/2026,n/a,428,4,yes,yes,24,"meeting; 12 decisions, 12 tasks; undecided item"
+G040,meeting,meeting,none,12/23/2026,n/a,504,4,yes,yes,34,"meeting; 12 decisions, 22 tasks; NO punctuation"
+G041,interview,interview,none,12/23/2026,n/a,143,2,no,yes,0,interview; no decisions
+G042,interview,interview,none,12/23/2026,n/a,116,2,no,yes,0,interview; no decisions
+G043,interview,interview,none,12/23/2026,n/a,107,2,no,yes,0,interview; no decisions
+G044,interview,interview,none,12/23/2026,n/a,145,2,no,yes,0,interview; no decisions
+G045,interview,interview,none,12/23/2026,n/a,141,2,no,yes,0,interview; no decisions
+G046,interview,interview,none,12/23/2026,n/a,122,2,no,yes,0,interview; no decisions
+G047,interview,interview,none,12/23/2026,n/a,120,2,no,yes,0,interview; no decisions
+G048,interview,interview,none,12/23/2026,n/a,136,2,no,yes,0,interview; no decisions
+G049,interview,interview,none,12/23/2026,n/a,144,2,no,yes,0,interview; no decisions
+G050,interview,interview,none,12/23/2026,n/a,112,2,no,yes,0,interview; no decisions; NO punctuation
+G051,interview,interview,none,12/23/2026,n/a,132,2,no,yes,0,interview; no decisions
+G052,interview,interview,none,12/23/2026,n/a,121,2,no,yes,0,interview; no decisions
+G053,interview,interview,none,12/23/2026,n/a,122,2,no,yes,0,interview; no decisions
+G054,interview,interview,none,12/23/2026,n/a,102,2,no,yes,0,interview; no decisions
+G055,interview,interview,none,12/23/2026,n/a,131,2,no,yes,0,interview; no decisions
+G056,interview,interview,none,12/23/2026,n/a,145,2,no,yes,0,interview; no decisions
+G057,interview,interview,none,12/23/2026,n/a,136,2,no,yes,0,interview; no decisions
+G058,interview,interview,none,12/23/2026,n/a,137,2,no,yes,0,interview; no decisions
+G059,interview,interview,none,12/23/2026,n/a,146,2,no,yes,0,interview; no decisions
+G060,interview,interview,none,12/23/2026,n/a,133,2,no,yes,0,interview; no decisions; NO punctuation
